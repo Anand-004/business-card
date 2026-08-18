@@ -20,8 +20,11 @@
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
     /* box-shadow: #44ACFF 0px 7px 29px 0px; */
     flex-shrink: 0;
+    border-radius: 10px;
+    overflow: hidden;
     
 }
+
 
 .card-det{
     background-color:#F9F6C4;
