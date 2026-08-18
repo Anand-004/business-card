@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.card{
+    width: 550px;
+    height: 300px;
+    border: 2px solid black;
+    
+}
+
+.card-det{
+    /* background-color: aquamarine; */
+    height: 80%;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
+
+
+.myimage img{
+    width: 150px;
+    border: 1px solid black;
+}
+
+.mydet{
+    height: 70%;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.gmail{
+    font-size: 22px;
+}
+
+.mydet a{
+    text-decoration: none;
+    color: rgb(136, 73, 254);
+    font-size: 18px;
+    font-weight: bold;
+    width: 100px;
+}
+
+
+
+.card-slogan{
+    height: 20%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    font-size: 12px;
+    color: slategray;
+}
+
+.card-slogan h2{
+    font-size: 24px;
+    
+}
