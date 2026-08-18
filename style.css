@@ -8,19 +8,23 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
     font-family:'Courier New', Courier, monospace;
+    background-color: #FE9EC7;
 }
 
 .card{
     width: 550px;
     height: 300px;
-    border: 2px solid black;
+    border: 1px solid black;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    /* box-shadow: #44ACFF 0px 7px 29px 0px; */
+    flex-shrink: 0;
     
 }
 
 .card-det{
-    /* background-color: aquamarine; */
+    background-color:#F9F6C4;
     height: 80%;
     display:flex;
     justify-content: space-around;
@@ -64,9 +68,22 @@
     padding: 0 10px;
     font-size: 12px;
     color: slategray;
+    background-color: #89D4FF;
 }
 
 .card-slogan h2{
     font-size: 24px;
     
+}
+
+
+.card-back{
+    display:none;
+}
+
+
+@media (max-width: 600px){
+    .card{
+        transform: rotateZ(90deg);
+    }
 }
