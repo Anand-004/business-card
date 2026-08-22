@@ -48,6 +48,7 @@
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
     background-color:#F9F6C4;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     width: 100%;
@@ -64,6 +65,7 @@
 
 .card-back img{
     width: 150px;
+    margin-bottom: 20px;
 }
 
 
@@ -106,12 +108,12 @@
     font-size: 22px;
 }
 
-.mydet a{
+a{
     text-decoration: none;
     color: rgb(136, 73, 254);
     font-size: 18px;
     font-weight: bold;
-    width: 100px;
+    /* width: 100px; */
 }
 
 
